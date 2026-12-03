@@ -2,7 +2,7 @@
 
 Analysis code for a district-level study of recall after national liver cancer surveillance (ultrasound with serum alpha-fetoprotein) in South Korea: the proportion of judged examinations requiring follow-up within three months or further examination for suspected liver cancer, 229 districts (si-gun-gu), 2018–2024, analysed with Bayesian spatiotemporal models (R-INLA, BYM2).
 
-Released under the MIT licence. Version 1.0.0. Archived copy: https://doi.org/10.5281/zenodo.24764981
+Released under the MIT licence. Version 1.0.1. Archived copy: https://doi.org/10.5281/zenodo.24773970
 
 ## Contents
 
@@ -15,6 +15,8 @@ Code and model-settings files only. No data, adjacency graph, boundary file, ass
 | `scripts/03_panel_vif_spec.py` | Joins covariates by district code, variance inflation factors, writes the analytic panel, model list (39 models) and settings |
 | `scripts/04_merge_summary.py` | Combines the two fitting runs (main run and continuation run), checks that the main model is identical, applies the fixed robustness rule with failed models removed from the denominators |
 | `scripts/05_results_numbers.py`, `06_tables.py`, `07_figures.py`, `08_build_refs.py` | Descriptive numbers, tables, figures and numbered references for the manuscript |
+| `scripts/09_supp_tables.py` | Supplementary Tables S3 (variable definitions), S4 (data checks), S5 (STROBE checklist) and S6 (variation and diagnostics) |
+| `scripts/11_gate_extra.py` | Extra data checks without refitting (year-to-year changes, national table against district sums, boundary codes, adjacency graph) |
 | `kit/` | Common fitting kit used by the series (prepare, fit, check, summarise; R-INLA), with this study's `models.csv` and `config.json`; `*_continuation` files are the settings of the continuation run |
 
 Folder and file names written by the scripts are partly in Korean because the work folders are Korean.
@@ -27,7 +29,7 @@ Folder and file names written by the scripts are partly in Korean because the wo
 
 ## Running
 
-Set `LVJD_RAW_DIR` (official downloads), `LVJD_SHARED_DIR` (code table, common covariate file), `LVJD_WORK_DIR` (working folder) and `LVJD_SHP` (district boundary file, figures only). Run `scripts/01`–`03`, then the kit: `kit_prepare.py <folder>`, `kit_drive.py <folder> first|all`, `kit_check.py <folder> shape|freeze|complete`, `kit_summary.py <folder>`, then `scripts/04`–`08`.
+Set `LVJD_RAW_DIR` (official downloads), `LVJD_SHARED_DIR` (code table, common covariate file), `LVJD_WORK_DIR` (working folder) and `LVJD_SHP` (district boundary file, figures only). Run `scripts/01`–`03`, then the kit: `kit_prepare.py <folder>`, `kit_drive.py <folder> first|all`, `kit_check.py <folder> shape|freeze|complete`, `kit_summary.py <folder>`, then `scripts/04`–`09` (and `11` for the extra data checks).
 
 Expected counts and offsets are computed from observed counts without adding any constant (no +1 or other offset constant is used).
 
@@ -38,3 +40,8 @@ Software: R 4.6.0, INLA 25.10.19; Python 3.9.6, pandas 2.3.3, numpy 2.0.2, scipy
 ## Use of AI
 
 Claude (Anthropic) was used to write and run this code under the author's direction; the author checked the outputs and takes responsibility for the code.
+
+## Changes
+
+- 1.0.1 (2026-12-03): table labels (rate ratios for negative binomial and Poisson models), half-up rounding, figure font and panel-letter sizes, sentence-case reference titles with DOIs, and new scripts for Supplementary Tables S3–S6 and extra data checks. Model specifications, fitted models and estimates are unchanged.
+- 1.0.0 (2026-12-03): first release.

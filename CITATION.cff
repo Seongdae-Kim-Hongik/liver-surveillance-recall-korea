@@ -7,8 +7,8 @@ authors:
     given-names: Seongdae
     affiliation: "SNU College, Seoul National University"
     orcid: "https://orcid.org/0000-0002-1525-0091"
-version: "1.0.0"
+version: "1.0.1"
 date-released: 2026-12-03
 license: MIT
 repository-code: "https://github.com/Seongdae-Kim-Hongik/liver-surveillance-recall-korea"
-doi: "10.5281/zenodo.24764981"
+doi: "10.5281/zenodo.24773970"
