@@ -1,0 +1,13 @@
+*.csv
+!kit/models.csv
+!kit/models_continuation.csv
+*.json
+!kit/config.json
+!kit/config_continuation.json
+!.zenodo.json
+*.rds
+*.xlsx
+*.shp
+*.graph
+__pycache__/
+.DS_Store

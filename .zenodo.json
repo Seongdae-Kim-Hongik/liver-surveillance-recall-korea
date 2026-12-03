@@ -1,0 +1,31 @@
+{
+ "title": "How much does recall after liver cancer surveillance ultrasound vary across Korean districts?",
+ "upload_type": "software",
+ "version": "1.0.0",
+ "license": "MIT",
+ "access_right": "open",
+ "creators": [
+  {
+   "name": "Kim, Seongdae",
+   "affiliation": "SNU College, Seoul National University",
+   "orcid": "0000-0002-1525-0091"
+  }
+ ],
+ "description": "Code-only archive of a district-level analysis of recall after national liver cancer surveillance ultrasound across 229 districts of South Korea, 2018-2024 (Bayesian spatiotemporal models in R-INLA). No data are included.",
+ "keywords": [
+  "liver cancer surveillance",
+  "ultrasonography",
+  "recall",
+  "quality indicators",
+  "spatiotemporal",
+  "INLA",
+  "Korea"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/Seongdae-Kim-Hongik/liver-surveillance-recall-korea/tree/v1.0.0",
+   "relation": "isSupplementTo",
+   "scheme": "url"
+  }
+ ]
+}
